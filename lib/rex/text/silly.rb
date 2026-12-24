@@ -4,7 +4,7 @@ module Rex
     # We are re-opening the module to add these module methods.
     # Breaking them up this way allows us to maintain a little higher
     # degree of organisation and make it easier to find what you're looking for
-    # without hanging the underlying calls that we historically rely upon.
+    # without changing the underlying calls that we historically rely upon.
 
     #
     # Converts a string to one similar to what would be used by cowsay(1), a UNIX utility for
