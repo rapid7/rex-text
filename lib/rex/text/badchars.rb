@@ -4,11 +4,11 @@ module Rex
     # We are re-opening the module to add these module methods.
     # Breaking them up this way allows us to maintain a little higher
     # degree of organisation and make it easier to find what you're looking for
-    # without hanging the underlying calls that we historically rely upon.
+    # without changing the underlying calls that we historically rely upon.
 
     #
     # Return the index of the first badchar in +data+, otherwise return
-    # nil if there wasn't any badchar occurences.
+    # nil if there weren't any badchar occurrences.
     #
     # @param data [String] The string to check for bad characters
     # @param badchars [String] A list of characters considered to be bad

@@ -3,7 +3,7 @@ module Rex
     # We are re-opening the module to add these module methods.
     # Breaking them up this way allows us to maintain a little higher
     # degree of organisation and make it easier to find what you're looking for
-    # without hanging the underlying calls that we historically rely upon.
+    # without changing the underlying calls that we historically rely upon.
 
     #
     # Returns the escaped hex version of the supplied string
@@ -27,7 +27,7 @@ module Rex
 
     #
     # Returns the string with nonprintable hex characters sanitized to ascii.
-    # Similiar to {.to_hex}, but regular ASCII is not translated if +count+ is 1.
+    # Similar to {.to_hex}, but regular ASCII is not translated if +count+ is 1.
     #
     # @example
     #   Rex::Text.to_hex_ascii("\x7fABC\0") # => "\\x7fABC\\x00"

@@ -4,7 +4,7 @@ module Rex
     # We are re-opening the module to add these module methods.
     # Breaking them up this way allows us to maintain a little higher
     # degree of organisation and make it easier to find what you're looking for
-    # without hanging the underlying calls that we historically rely upon.
+    # without changing the underlying calls that we historically rely upon.
 
     #
     # Creates a comma separated list of numbers
@@ -62,7 +62,7 @@ module Rex
     end
 
     #
-    # Pack a value as 64 bit litle endian; does not exist for Array.pack
+    # Pack a value as 64 bit little endian; does not exist for Array.pack
     #
     def self.pack_int64le(val)
       [val & 0x00000000ffffffff, val >> 32].pack("V2")

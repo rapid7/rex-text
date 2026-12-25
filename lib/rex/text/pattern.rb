@@ -4,7 +4,7 @@ module Rex
     # We are re-opening the module to add these module methods.
     # Breaking them up this way allows us to maintain a little higher
     # degree of organisation and make it easier to find what you're looking for
-    # without hanging the underlying calls that we historically rely upon.
+    # without changing the underlying calls that we historically rely upon.
 
     #
     # Creates a pattern that can be used for offset calculation purposes.  This
@@ -40,7 +40,7 @@ module Rex
     end
 
     # Step through an arbitrary number of sets of bytes to build up a findable pattern.
-    # This is mostly useful for experimentially determining offset lengths into memory
+    # This is mostly useful for experimentally determining offset lengths into memory
     # structures. Note that the supplied sets should never contain duplicate bytes, or
     # else it can become impossible to measure the offset accurately.
     def self.patt2(len, sets = nil)

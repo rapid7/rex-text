@@ -4,12 +4,12 @@ module Rex
     # We are re-opening the module to add these module methods.
     # Breaking them up this way allows us to maintain a little higher
     # degree of organisation and make it easier to find what you're looking for
-    # without hanging the underlying calls that we historically rely upon.
+    # without changing the underlying calls that we historically rely upon.
 
 
 
     #
-    # Encode a string in a manor useful for HTTP URIs and URI Parameters.
+    # Encode a string in a manner useful for HTTP URIs and URI Parameters.
     #
     def self.uri_encode(str, mode = 'hex-normal')
       return "" if str == nil
